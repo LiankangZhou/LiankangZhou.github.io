@@ -222,3 +222,13 @@ footer { padding: 14px 0 44px; color: var(--muted); text-align: center; font-siz
   a { color: inherit; }
   footer { padding: 8mm 0 0; font-size: 8pt; }
 }
+
+/* Part B continues the report with the same figure and table layouts. */
+.part-divider { border-top: 4px solid var(--accent); }
+#part-b .pipeline { margin-top: 24px; }
+#b4 details .wide-figure { margin-bottom: 30px; }
+#b5 td, #b4 td { font-variant-numeric: tabular-nums; }
+@media print {
+  #part-b { break-before: page; }
+  .part-divider { border-top: 0; }
+}
