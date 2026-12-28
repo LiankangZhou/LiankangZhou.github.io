@@ -6,6 +6,5 @@ Personal homepage of Liankang (Lucas) Zhou, Ph.D. student in Systems Engineering
 
 * [About me](https://liankangzhou.github.io/about/)
 * [Internships](https://liankangzhou.github.io/internship/)
-* [CS 280A projects](https://liankangzhou.github.io/cs280a/)
 
 The website files are in [`docs/`](docs/).
