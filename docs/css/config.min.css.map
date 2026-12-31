@@ -4,12 +4,12 @@
 	"sourceRoot": "/Users/lucaszhou/Desktop/personal website/liankang-site",
 	"sources": [
 		"themes/FixIt/assets/css/config.template.scss",
-		"../liankang-site/themes/FixIt/assets/css/_variables.scss",
-		"../liankang-site/themes/FixIt/assets/css/_partials/_maps/_admonition.scss",
-		"../liankang-site/themes/FixIt/assets/css/_partials/_maps/_alert.scss",
-		"../liankang-site/themes/FixIt/assets/css/_partials/_maps/_code-type.scss",
-		"../liankang-site/themes/FixIt/assets/css/_partials/_maps/_colors.scss",
-		"../liankang-site/themes/FixIt/assets/css/_partials/_maps/_utilities.scss"
+		"themes/FixIt/assets/css/_variables.scss",
+		"themes/FixIt/assets/css/_partials/_maps/_admonition.scss",
+		"themes/FixIt/assets/css/_partials/_maps/_alert.scss",
+		"themes/FixIt/assets/css/_partials/_maps/_code-type.scss",
+		"themes/FixIt/assets/css/_partials/_maps/_colors.scss",
+		"themes/FixIt/assets/css/_partials/_maps/_utilities.scss"
 	],
 	"sourcesContent": [
 		"@charset \"utf-8\";\n\n@import \"_variables\";\n$base: \"/\" !default;\n\n:root {\n  #{$rootPrefix}base: \"#{$base}\";\n  #{$rootPrefix}logo-img: url(\"/images/fixit.min.svg\");\n  #{$rootPrefix}loading-img: url(\"/images/loading.min.svg\");\n}\n",
