@@ -5,6 +5,6 @@
 Personal homepage of Liankang (Lucas) Zhou, Ph.D. student in Systems Engineering at UC Berkeley.
 
 * [About me](https://liankangzhou.github.io/about/)
-* [Internships](https://liankangzhou.github.io/internship/)
+* [Research](https://liankangzhou.github.io/research/)
 
 The website files are in [`docs/`](docs/).
